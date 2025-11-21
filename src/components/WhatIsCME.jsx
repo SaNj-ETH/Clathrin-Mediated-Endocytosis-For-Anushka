@@ -23,7 +23,7 @@ export default function WhatIsCME() {
                         WHAT IS CME?
                     </h2>
                     <p style={{ color: 'var(--color-text-muted)', fontSize: '1.1rem', maxWidth: '800px', margin: '0 auto' }}>
-                        A sophisticated molecular machinery that allows cells to selectively internalize extracellular molecules
+                        Clathrin‑Mediated Endocytosis (CME) is a highly regulated cellular pathway that enables cells to selectively capture extracellular cargo. It begins with cargo recognition by receptor‑ligand interactions, followed by recruitment of adaptor complexes (AP‑1, AP‑2) that link cargo to clathrin triskelions. These triskelions assemble into a curved lattice, driving membrane invagination. Dynamin then forms a helical collar that constricts to sever the nascent vesicle. Finally, the clathrin coat is removed by Hsc70 and auxilin, allowing the vesicle to fuse with early endosomes for cargo delivery.
                     </p>
                 </motion.div>
 

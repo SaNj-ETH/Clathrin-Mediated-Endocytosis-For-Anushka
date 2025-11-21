@@ -3,6 +3,8 @@ import HeroSection from './components/HeroSection';
 import WhatIsCME from './components/WhatIsCME';
 import CMEMechanismSection from './components/CMEMechanismSection';
 import Interactive3DExplorer from './components/Interactive3DExplorer';
+import References from './components/References';
+
 import './index.css';
 
 function App() {
@@ -12,6 +14,7 @@ function App() {
       <WhatIsCME />
       <CMEMechanismSection />
       <Interactive3DExplorer />
+      <References />
 
       {/* Footer */}
       <footer style={{

@@ -37,6 +37,13 @@ const cmeSteps = [
         description: 'After scission, the clathrin coat is rapidly disassembled by Hsc70 and auxilin, releasing the vesicle for fusion with endosomes.',
         details: 'The naked vesicle can now fuse with early endosomes to deliver its cargo.',
         color: '#00ffcc'
+    },
+    {
+        id: 6,
+        title: 'Vesicle Transport',
+        description: 'Motor protein Myo6 transports the uncoated vesicle along actin filaments to its intracellular destination.',
+        details: 'Myo6 moves towards the minus end of actin, ensuring precise cargo delivery within the cell.',
+        color: '#ffcc00'
     }
 ];
 

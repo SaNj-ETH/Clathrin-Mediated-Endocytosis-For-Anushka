@@ -2,12 +2,20 @@ import React, { Suspense, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls, PerspectiveCamera } from '@react-three/drei';
 import { ClathrinTriskelion, DynaminHelix } from './3D/MolecularStructures';
+import { AP2Model } from './3D/AP2Model';
+import { Hsc70Model } from './3D/Hsc70Model';
+import { AuxilinModel } from './3D/AuxilinModel';
+import { Myo6Model } from './3D/Myo6Model';
 import { motion } from 'framer-motion';
 import { Rotate3D, ZoomIn } from 'lucide-react';
 
 const molecules = [
     { id: 'clathrin', name: 'Clathrin Triskelion', component: ClathrinTriskelion, description: '3-legged protein complex that forms the coat' },
     { id: 'dynamin', name: 'Dynamin Helix', component: DynaminHelix, description: 'GTPase that constricts and severs membrane' },
+    { id: 'ap2', name: 'AP‑2 Adaptor', component: AP2Model, description: 'Adaptor complex linking cargo to clathrin' },
+    { id: 'hsc70', name: 'Hsc70 Chaperone', component: Hsc70Model, description: 'Facilitates coat uncoating' },
+    { id: 'auxilin', name: 'Auxilin', component: AuxilinModel, description: 'Co‑factor for Hsc70 during uncoating' },
+    { id: 'myo6', name: 'Myo6 Motor', component: Myo6Model, description: 'Motor protein transporting vesicles' },
 ];
 
 export default function Interactive3DExplorer() {
